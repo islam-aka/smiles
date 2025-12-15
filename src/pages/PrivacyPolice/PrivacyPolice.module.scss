@@ -1,0 +1,45 @@
+@import "../../styles/variables";
+
+.wrapper {
+  background-color: $bg-light-grey;
+  padding-bottom: 40px;
+  padding-top: 48px;
+
+  @media all and (max-width: 768px) {
+    padding-top: 24px;
+  }
+  .container {
+    max-width: 1280px;
+    padding: 0 20px;
+    margin: 0 auto 64px;
+    h1 {
+      margin-bottom: 64px;
+
+      @media all and (max-width: 768px) {
+        margin-bottom: 32px;
+      }
+      @media all and (max-width: 525px) {
+        font-size: 32px;
+      }
+    }
+    h2 {
+      margin: 0 0 48px 0;
+      color: $main-grey;
+
+      @media all and (max-width: 998px) {
+        margin: 0 0 24px 0;
+      }
+    }
+    .info {
+      display: grid;
+      gap: 16px;
+      
+      @media all and (max-width: 998px) {
+        gap: 12px;
+      }
+      @media all and (max-width: 998px) {
+        gap: 12px;
+      }
+    }
+  }
+}

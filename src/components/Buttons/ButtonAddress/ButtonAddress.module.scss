@@ -1,0 +1,61 @@
+@import '@/styles/variables';
+.button {
+  position: relative;
+  width: 270px;
+  height: 40px;
+
+  @media all and (max-width: 900px) {
+    text-align: center;
+  }
+
+  @media all and (max-width: 768px) {
+    width: 200px;
+  }
+
+  @media all and (max-width: 400px) {
+    width: 180px;
+  }
+  &__address {
+    text-align: start;
+    height: 40px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 250px;
+    white-space: nowrap;
+    text-transform: uppercase;
+    background: $main-yellow;
+    color: $light-black;
+    border: none;
+    border-radius: 12px;
+    font-family: $exo2;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 0.9;
+    padding: 13.5px 18px 13.5px 34px;
+    position: relative;
+    @media all and (max-width: 768px) {
+      max-width: 200px;
+    }
+    @media all and (max-width: 400px) {
+      padding: 4px 8px 4px 24px;
+      width: 180px;
+      text-align: center;
+    }
+    &:hover {
+      cursor: pointer;
+    }
+    &:after {
+      content: '';
+      width: 15px;
+      height: 20px;
+      background: url('/src/assets/icons/ico-address-point.svg') center center no-repeat;
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      @media all and (max-width: 400px) {
+        left: 6px;
+      }
+    }
+  }
+}

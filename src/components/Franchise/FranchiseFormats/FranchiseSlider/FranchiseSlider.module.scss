@@ -1,0 +1,39 @@
+@import '../../../../styles/variables';
+
+.toggle {
+	width: 64px;
+	height: 32px;
+	background: linear-gradient(180deg, #33A937, #28852B);
+	border-radius: 40px;
+	position: relative;
+	display: flex;
+	align-items: center;
+	padding: 4px;
+	cursor: pointer;
+	transition: 'background' 0.3s ease-in-out;
+	// box-shadow: inset -3px -3px 5px rgba(0, 0, 0, 0.3),
+	// 	inset 3px 3px 5px rgba(255, 255, 255, 0.3);
+	border: none;
+
+	.thumb {
+		width: 24px;
+		height: 24px;
+		background: radial-gradient(circle at 30% 30%, #F9EB1D, #B3A805);
+		border-radius: 50%;
+		transition: transform 0.3s ease-in-out;
+		// box-shadow: -3px -3px 5px rgba(255, 255, 255, 0.6),
+		// 	3px 3px 5px rgba(0, 0, 0, 0.3);
+		position: absolute;
+		left: 4px;
+		top: 50%;
+		transform: translateY(-50%);
+	}
+
+	&.on {
+		background: linear-gradient(180deg, #28852B, #33A937);
+
+		.thumb {
+			left: calc(64px - 28px);
+		}
+	}
+}

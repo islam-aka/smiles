@@ -1,0 +1,19 @@
+@import '@/styles/variables';
+
+.container {
+  display: flex;
+  align-items: center;
+
+  .breadcrumbs {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: setLH(14, 15.4);
+    color: #9e9e9e;
+
+    &.active {
+      color: $main-grey;
+      font-weight: 600;
+    }
+  }
+}

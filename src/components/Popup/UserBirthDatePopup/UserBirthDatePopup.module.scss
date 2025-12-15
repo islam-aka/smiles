@@ -1,0 +1,78 @@
+@import '@/styles/variables';
+
+.birthDate {
+  width: 464px;
+  height: 300px;
+
+  border-radius: 30px;
+  padding: 32px;
+  &__title {
+    color: rgba(87, 87, 87, 1);
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 30px;
+  }
+  &__subtitle {
+    font-size: 18px;
+    margin: 0;
+    text-transform: initial;
+    font-weight: 500;
+  }
+  &__date {
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    background-color: rgba(246, 246, 246, 1);
+    border-radius: 10px;
+
+    &-input {
+      position: relative;
+      height: 50px;
+      padding: 8px 5px;
+
+      input {
+        cursor: pointer;
+        width: 120px;
+        height: 34px;
+        border: none;
+        outline: none;
+        background-color: rgba(246, 246, 246, 1);
+        border-bottom: 2px solid rgba(221, 220, 218, 1);
+        background: url('@/assets/icons/arrowsToBirthDate.svg') no-repeat 98%;
+        &:not(:placeholder-shown) {
+          color: rgba(158, 158, 158, 1);
+          text-transform: uppercase;
+          font-weight: 500;
+          font-size: 18px;
+        }
+        &::placeholder {
+          color: rgba(158, 158, 158, 1);
+          text-transform: uppercase;
+          font-weight: 500;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+}
+
+.dropdown {
+  position: absolute;
+  top: 88%;
+  left: 0;
+  z-index: 10;
+  cursor: pointer;
+  color: rgba(158, 158, 158, 1);
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 15px;
+  height: 100px;
+  overflow-y: auto;
+  width: 100%;
+  padding-left: 5px;
+  background-color: rgba(246, 246, 246, 1);
+}

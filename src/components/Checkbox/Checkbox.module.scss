@@ -1,0 +1,29 @@
+@import '../../styles/variables';
+.checkbox {
+  margin-top: 31px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  &__input {
+    visibility: hidden;
+    opacity: 0;
+    width: 1px;
+    margin: 0;
+  }
+  &__fake {
+    display: inline-block;
+    width: 19.2px;
+    height: 19.2px;
+    border: 2px solid $main-green;
+    border-radius: 5px;
+    &.checked {
+      background: url('/src/assets/icons/ico-checkbox-green.svg') center center no-repeat;
+    }
+  }
+  &__descr {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: setLH(14, 15.4);
+    color: $grey;
+  }
+}

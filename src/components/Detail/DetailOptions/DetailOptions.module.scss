@@ -1,0 +1,48 @@
+@import '@/styles/variables';
+
+.option {
+  margin-top: 24px;
+  &__title {
+    margin: 0;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: setLH(24, 29);
+    color: $main-grey;
+    text-transform: uppercase;
+  }
+  &__checks {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+  }
+  &__label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+    &:hover {
+      cursor: pointer;
+    }
+  }
+  &__check {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #dddcda;
+    border-radius: 4px;
+    margin: 0;
+    &:checked {
+      border-color: $main-green;
+      background: url('/src/assets/icons/ico-checkbox-green.svg') center center no-repeat;
+    }
+  }
+  &__check-text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: setLH(16, 18);
+    color: #575757;
+  }
+}

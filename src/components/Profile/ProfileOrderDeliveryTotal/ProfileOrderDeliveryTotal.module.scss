@@ -1,0 +1,27 @@
+@import '@/styles/variables';
+
+.order-card__total {
+  margin-top: auto;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14.5px 18px;
+  @media all and (max-width: 400px) {
+    padding: 14.5px 8px;
+  }
+  span {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 19px;
+    text-transform: uppercase;
+    color: $grey;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  span:last-child {
+    min-width: 65px;
+    justify-content: flex-end;
+  }
+}

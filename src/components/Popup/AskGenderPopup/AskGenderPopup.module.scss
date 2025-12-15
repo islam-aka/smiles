@@ -1,0 +1,22 @@
+@import '@/styles/variables';
+
+.gender {
+  width: 464px;
+  height: 170px;
+  border-radius: 30px;
+  padding: 32px;
+  p {
+    font-weight: 800;
+    font-size: 30px;
+    color: rgba(87, 87, 87, 1);
+    margin: 0 auto;
+    margin-bottom: 19px;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  &__btns {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,37 @@
+@import '../../styles/variables';
+
+.banner {
+  margin-bottom: 4.5%;
+  max-width: 1280px;
+  max-height: 250px;
+  border-radius: 24px;
+
+  &__item {
+    max-width: 1280px;
+    max-height: 250px;
+    height: 250px;
+    width: 95%;
+    margin: auto;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    @media all and (max-width: 850px) {
+      height: 338px;
+      max-width: 324px;
+    }
+    a {
+      height: 100%;
+    }
+    img {
+      border-radius: 24px;
+      height: 100%;
+      color: #dbdbdb;
+    }
+  }
+  .skeleton {
+    width: 95%;
+    margin: 0 auto;
+  }
+}

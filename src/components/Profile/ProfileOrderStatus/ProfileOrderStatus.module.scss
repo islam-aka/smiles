@@ -1,0 +1,77 @@
+@import '@/styles/variables';
+
+.status-list {
+  border-top: 1px solid #dddcda;
+  border-bottom: 1px solid #dddcda;
+  list-style: none;
+  margin: 14px 0 0 0;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @media all and (max-width: 400px) {
+    padding: 0 8px;
+  }
+  &__item {
+    text-align: center;
+    width: 79px;
+    height: 70px;
+    &:first-child .status-list__icon:before {
+      display: none;
+    }
+    &--done {
+      .status-list__icon {
+        background: $main-yellow;
+        svg {
+          fill: $main-green;
+        }
+        &:before {
+          background: $main-green;
+        }
+        rect {
+          fill: $main-yellow;
+        }
+      }
+    }
+  }
+  &__icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f6f6f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    position: relative;
+    svg {
+      fill: #9e9e9e;
+    }
+    &:before {
+      content: '';
+      width: 60px;
+      height: 2px;
+      background: #dddcda;
+      border-radius: 2px;
+      position: absolute;
+      top: 50%;
+      left: -200%;
+    }
+  }
+  &--delivery {
+    .status-list__item .status-list__icon:before {
+      width: 30px;
+      left: -42px;
+    }
+  }
+  &__text {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1;
+    color: #8e8e8e;
+    margin: 5px 0 0 0;
+  }
+  &__item--done &__text {
+    color: $main-grey;
+  }
+}

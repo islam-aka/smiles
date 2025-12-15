@@ -1,0 +1,42 @@
+@import "../../styles/variables";
+
+.tabs {
+  display: flex;
+  width: 18.5rem;
+  align-items: center;
+  justify-content: space-between;
+  list-style-type: none;
+  padding: 0 0 0 18px;
+  cursor: pointer;
+  -ms-user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  &-list {
+    font-family: "Exo 2";
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: $main-grey;
+    padding: 8px;
+
+    &.active {
+      background: #fdf8b8;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 8px;
+    }
+  }
+}
+
+//adaptive
+
+.tabs {
+  @media all and (max-width: 350px) {
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

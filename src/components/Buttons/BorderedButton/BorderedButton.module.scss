@@ -1,0 +1,21 @@
+@import '@/styles/variables';
+
+.button {
+  width: 100%;
+  padding: 12.5px 0;
+  background-color: $soft-secondary-yellow;
+  border: 1px solid $main-yellow;
+  outline: none;
+  border-radius: 78px;
+  text-transform: uppercase;
+  color: $main-grey;
+  font-family: $exo2;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 300ms;
+  line-height: 100%;
+
+  &:hover {
+    background-color: #e4e4e2;
+  }
+}

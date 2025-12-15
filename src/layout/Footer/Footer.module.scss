@@ -1,0 +1,197 @@
+@import '../../styles/variables';
+
+.footer {
+  padding: 40px 0;
+  text-transform: uppercase;
+  background: #fff;
+  &__market {
+    display: none;
+  }
+  &__middle {
+    background: #f6f6f6;
+    padding: 30px 40px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-content {
+      max-width: 730px;
+    }
+    &-subttl {
+      color: #00881d;
+      font-size: 26px;
+      font-weight: 900;
+      line-height: 1;
+      margin: 0;
+    }
+    &-ttl {
+      font-size: 40px;
+      font-weight: 900;
+      color: #575757;
+      margin: 0;
+      line-height: 1;
+    }
+    &-button {
+      min-width: 400px;
+      font-family: $exo2;
+      background: $secondary-yellow;
+      border: none;
+      outline: none;
+      border-radius: 50px;
+      padding: 25px 30px;
+      color: $main-grey;
+      font-size: 30px;
+      line-height: 0.92;
+      font-weight: 800;
+      text-transform: uppercase;
+      transition: 0.3s;
+      &:hover {
+        cursor: pointer;
+        background: $main-grey;
+        color: $main-yellow;
+      }
+      @media (max-width: 550px) {
+        min-width: 200px;
+      }
+    }
+  }
+  &__bottom {
+    margin-top: 80px;
+    &-img {
+      max-width: 387px;
+      overflow: hidden;
+      margin: 0 auto;
+    }
+    &-list {
+      list-style: none;
+      margin: 50px 0 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 74px;
+    }
+    &-link {
+      text-decoration: none;
+      text-transform: uppercase;
+      color: $main-grey;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.4;
+      transition: 0.3s;
+      &:hover {
+        color: $main-yellow;
+      }
+    }
+    &-copy {
+      position: relative;
+    }
+    &-copy-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-size: 14px;
+      font-weight: 600;
+      color: $main-grey;
+      position: relative;
+      min-height: 45px;
+      margin: 40px 0 0;
+      a {
+        text-decoration: none;
+        color: $main-grey;
+        transition: 0.3s;
+        &:hover {
+          color: darkcyan;
+        }
+      }
+    }
+  }
+  &__social {
+    &-list {
+      @extend %list;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    &-link {
+      font-size: 0;
+      display: block;
+      width: 45px;
+      height: 45px;
+      position: relative;
+      &:before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 100%;
+        height: 100%;
+        transform: translate(-50%, -50%);
+      }
+      &:hover svg {
+        fill: $main-yellow;
+      }
+      &--insta:before {
+        background: url('/src/assets/icons/ico-instagram.svg') center center no-repeat;
+      }
+      &--facebook:before {
+        background: url('/src/assets/icons/ico-facebook.svg') center center no-repeat;
+      }
+    }
+    &-bg {
+      fill: #fdf9bb;
+      transition: 0.3s;
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .footer {
+    &__market {
+      display: block;
+    }
+    &__middle {
+      display: block;
+      padding: 20px;
+      border-radius: 20px;
+      &-subttl {
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+      &-ttl {
+        font-size: 28px;
+        margin-bottom: 32px;
+      }
+      &-button {
+        font-size: 16px;
+        width: 100%;
+      }
+    }
+    &__bottom-list {
+      flex-wrap: wrap;
+      gap: 26px 14px;
+      li {
+        &:nth-child(2) {
+          order: 4;
+        }
+        &:nth-child(5) {
+          order: 5;
+        }
+      }
+    }
+    &__bottom-link {
+      padding: 9px 12px;
+      background: #f6f6f6;
+      border-radius: 40px;
+    }
+    &__social-list {
+      position: static;
+      margin: 32px auto 20px;
+      transform: none;
+      justify-content: center;
+    }
+  }
+}

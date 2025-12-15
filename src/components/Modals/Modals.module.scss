@@ -1,0 +1,21 @@
+@import '../../styles/variables';
+
+.modal {
+  &__backdrop {
+    background-color: rgba(0, 0, 0, 0.37);
+    position: fixed;
+    z-index: 10;
+    inset: 0px;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__content {
+    border-radius: 20px;
+    position: fixed;
+    z-index: 90;
+  }
+}

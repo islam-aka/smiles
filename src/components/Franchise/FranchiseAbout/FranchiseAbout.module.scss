@@ -1,0 +1,140 @@
+@import '../../../styles/variables';
+
+.about {
+  background: $light-black;
+  height: 815px;
+  width: 100%;
+  position: relative;
+  @media (width<=900px) {
+    background-image: url('../../../assets/backgrounds/franchise/bg_green_mobile.svg');
+    background-position: top left;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+  }
+  &::before {
+    content: '';
+    position: absolute;
+    top: -11%;
+    left: 40%;
+    z-index: 1;
+    background: url('../../../assets/icons/franchise/ico-franchise-logo.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 168px;
+    width: 163px;
+  }
+
+  .wrapper {
+    width: 100%;
+    height: 100%;
+    padding: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+
+    .left {
+      display: flex;
+      justify-content: end;
+      align-items: start;
+      flex-direction: column;
+      max-height: 602px;
+      width: 40%;
+      height: 100%;
+      padding: 84px 0 34px 0;
+      gap: 42px;
+
+      .text {
+        max-width: 414px;
+        max-height: 380px;
+        margin: 0;
+        font-family: $ttNeoris;
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 124%;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 24px;
+
+        p {
+          margin: 0;
+        }
+      }
+    }
+
+    .right {
+      // width: 100%;
+      height: 80%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .image_wrapper {
+        max-width: 602px;
+        max-height: 602px;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        border-radius: 42px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+        @media (width<=900px) {
+          aspect-ratio: 1;
+        }
+      }
+    }
+  }
+  @media (width<=900px) {
+    height: fit-content;
+    z-index: 2;
+    &::before {
+      top: -6%;
+      left: 20px;
+      width: 100px;
+      height: 104px;
+      z-index: 2;
+    }
+    .wrapper {
+      flex-direction: column;
+      justify-content: center;
+      gap: 54px;
+      position: relative;
+      padding: 40px 20px;
+      // ::before {
+      //   content: '';
+      //   position: absolute;
+      //   background-image: url('../../../assets/backgrounds/franchise/bg_green_star.svg');
+      //   background-size: cover;
+      //   background-repeat: no-repeat;
+      //   background-position: center;
+      //   left: -10%;
+      //   top: -90%;
+      //   z-index: 2;
+      //   width: 100vw;
+      //   height: 100%;
+      //   z-index: 1;
+      // }
+      .left {
+        width: 100%;
+        padding: 54px 0 34px 0;
+        gap: 70px;
+        .text {
+          // margin-top: 20px;
+          max-width: unset;
+        }
+      }
+      .right {
+        height: unset;
+      }
+    }
+  }
+}

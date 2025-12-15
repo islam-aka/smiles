@@ -1,0 +1,62 @@
+@import "../../styles/variables";
+
+
+
+.personal-datas__title,
+.public-offer__title {
+  color: rgba(87, 87, 87, 1);
+  font-size: 30px;
+  font-weight: 800;
+  text-transform: uppercase; 
+}
+
+
+.li-title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: setLH(18, 19.8);
+  color: rgba(87, 87, 87, 1);
+  text-transform: uppercase;
+}
+
+
+
+.personal-datas, .public-offer{
+  margin-top: 48px;
+  margin-bottom: 64px;
+  
+  h2 {
+    font-size: 50px;
+    font-weight: 800;
+    color: rgba(69, 69, 69, 1);
+  }
+  span {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: setLH(18, 19.8);
+    color: rgba(87, 87, 87, 1);
+  }
+  ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 48px;
+    li {
+      margin-top: 19.8px;
+      .ul__list {
+        list-style-type: disc;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding-left: 25px;
+        li{
+          margin-top: 0;
+        }
+      }
+    }
+  }
+}
+.other-conditions {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(87, 87, 87, 1);
+}
+

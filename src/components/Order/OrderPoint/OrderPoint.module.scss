@@ -1,0 +1,40 @@
+@import '@/styles/_variables';
+
+.point-button {
+  display: flex;
+  &__input {
+    width: 0;
+    margin: 0;
+    height: auto;
+  }
+  &__fake {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid $main-yellow;
+    color: $main-grey;
+    border-radius: 28px;
+    outline: none;
+    background: #fff;
+    padding: 10px 14px 10px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    margin-right: 0;
+    &:hover {
+      cursor: pointer;
+    }
+    p {
+      margin: 0;
+    }
+  }
+  &__image {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    vertical-align: bottom;
+  }
+  &__input:checked + .point-button__fake {
+    background: $main-yellow;
+  }
+}

@@ -1,0 +1,10 @@
+@import '../../styles/variables';
+
+.container {
+  max-width: 500px;
+  background-color: $main-yellow;
+  text-align: center;
+  color: $main-grey;
+  padding: 48px 24px 24px;
+  border-radius: 16px;
+}

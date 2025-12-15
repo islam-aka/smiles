@@ -1,0 +1,16 @@
+.loader{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 10px dashed teal;
+  animation: rotate 2s infinite linear;
+}
+
+@keyframes rotate {
+  from {
+      transform: rotate(0deg) scale(0.8);
+  }
+  to {
+      transform: rotate(360deg) scale(0.5);
+  }
+}

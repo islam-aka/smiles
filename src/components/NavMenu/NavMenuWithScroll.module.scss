@@ -1,0 +1,155 @@
+@import '../../styles/variables';
+
+.header {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding-top: 15px;
+  transition: 0.5s;
+  position: fixed;
+  top: 60px;
+  width: 100%;
+  z-index: 5;
+  box-shadow: $default-box-shadow;
+  transition: opacity 0.15s ease-in-out;
+
+  @media (max-width: 768px) {
+    top: 70px;
+    padding: 10px 10px 10px 0;
+    width: calc(100% + 15px);
+  }
+  @media (max-width: 450px) {
+    top: 50px;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    cursor: pointer;
+    gap: 12px;
+    &-basket {
+      display: flex;
+      gap: 12px;
+      @media all and (max-width: 768px) {
+        display: none;
+      }
+    }
+
+    &-shopCart,
+    &-merch {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 80px;
+      height: 80px;
+      text-align: center;
+      border-radius: 50%;
+      position: relative;
+
+      img {
+        width: 32px;
+        height: 32px;
+      }
+
+      &__quantity,
+      &-countMerch {
+        font-family: 'Exo 2';
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 18px;
+      }
+    }
+
+    &-shopCart {
+      background: $main-yellow;
+    }
+
+    &-merch {
+      display: flex;
+      background-color: $main-green;
+
+      p {
+        color: #fff;
+      }
+    }
+
+    &-menu {
+      display: flex;
+      justify-content: space-between;
+      column-gap: 10px;
+      height: 150px;
+      width: 100%;
+      @media (max-width: 1200px) {
+        overflow-x: scroll;
+        &::-webkit-scrollbar {
+          height: 0;
+        }
+      }
+      @media (max-width: 768px) {
+        height: 100px;
+      }
+      &__card,
+      &__active {
+        display: grid;
+        text-align: center;
+        justify-items: center;
+        grid-template-rows: 68% auto;
+        background: rgba(249, 249, 249, 1);
+        min-width: 130px;
+        height: 130px;
+        border-radius: 24px;
+        cursor: pointer;
+        padding: 10px 10px;
+        position: relative;
+        z-index: 2;
+        @media (max-width: 768px) {
+          height: 100px;
+        }
+        &::before {
+          content: '';
+          background: url('/src/assets/icons/ico-category-background.svg') center center no-repeat;
+          background-size: contain;
+          width: 100px;
+          height: 100px;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          opacity: 0;
+          z-index: -1;
+          transition: 0.3s;
+        }
+
+        &:hover::before {
+          opacity: 1;
+        }
+
+        img {
+          width: 100px;
+          @media (max-width: 768px) {
+            width: 80px;
+          }
+        }
+
+        p {
+          color: rgba(158, 158, 158, 1);
+          font-weight: 800;
+          text-transform: uppercase;
+          font-size: 12px;
+          text-align: center;
+          margin-top: 6px;
+        }
+      }
+
+      &__active::before {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+.header__container-menu::-webkit-scrollbar {
+  display: none;
+}

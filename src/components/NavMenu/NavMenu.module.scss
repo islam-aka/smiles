@@ -1,0 +1,61 @@
+@import "../../styles/variables";
+
+.navmenu {
+  position: fixed;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  padding: 15px 0 15px 15px;
+  z-index: 1;
+  left: -100%;
+  transition: 0.5s;
+  &--open {
+    z-index: 1;
+    left: 0;
+  }
+  &__close {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    margin-right: 24px;
+    &:hover {
+      background: $main-yellow;
+      cursor: pointer;
+    }
+  }
+  &__list {
+    @extend %list;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  &__link {
+    text-decoration: none;
+    color: $main-grey;
+    transition: 0.3s;
+    display: inline-block;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    &:hover {
+      background: $main-green;
+      color: #fff;
+    }
+  }
+}
+
+// @keyframes openNav {
+//   0% {
+//     left: -100%;
+//   }
+//   100% {
+//     left: 0;
+//   }
+// }

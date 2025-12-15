@@ -1,0 +1,77 @@
+@import '@/styles/variables';
+.address {
+  &__button-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+
+    @media all and (max-width: 768px) {
+      column-gap: 10px;
+    }
+    button {
+      @media all and (max-width: 768px) {
+        font-weight: 700;
+      }
+    }
+  }
+  &__button-full {
+    button {
+      margin: 4px 0;
+      width: 100%;
+      @media all and (max-width: 768px) {
+        font-weight: 700;
+      }
+    }
+  }
+  &__another {
+    width: 100%;
+    background-color: rgba(245, 245, 245, 1);
+    color: rgba(142, 142, 142, 1);
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 10px;
+    height: 36px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    @media all and (max-width: 768px) {
+      background-color: rgba(245, 245, 245, 1);
+      color: rgba(142, 142, 142, 1);
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 10px;
+      height: 36px;
+      border-radius: 50px;
+      text-transform: uppercase;
+    }
+  }
+}
+.address_name {
+  margin: 0;
+  border-radius: 12px;
+  padding: 8px;
+  border-bottom: 1px solid white;
+  &:hover {
+    cursor: pointer;
+    background: #f6f6f6;
+  }
+}
+
+.active {
+  border-bottom: 1px solid $light-grey;
+  background: #e6f9e5;
+  &:hover {
+    cursor: default;
+    background: #e6f9e5;
+  }
+}
+
+.bgClose {
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  opacity: 0.3;
+  background-color: #000000;
+}

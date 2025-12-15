@@ -1,0 +1,122 @@
+@import '../../styles/variables';
+
+.often__orders {
+  cursor: pointer;
+  margin: 8px 0 4px;
+  min-width: 190px;
+  max-width: 220px;
+  height: 90px;
+  padding: 9px 10px 5px 0;
+  box-shadow: 0px 4px 20px 0px rgba(91, 91, 91, 0.14);
+  border-radius: 12px;
+  display: flex;
+  gap: 5px;
+
+  @media all and (max-width: 700px) {
+    min-width: 220px;
+    margin: 14px 0 4px;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  &-image {
+    width: 85px;
+    display: flex;
+    align-items: center;
+  }
+  &-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    &-cost {
+      font-size: 18px;
+      font-weight: 700;
+      color: $main-green;
+      text-transform: uppercase;
+      margin: 0;
+      margin-bottom: 2px;
+    }
+    &-title {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: rgba(87, 87, 87, 1);
+      margin: 5px 0;
+    }
+  }
+}
+
+.often__order {
+  display: flex;
+  flex-direction: column;
+  min-width: 250px;
+  max-width: 250px;
+  cursor: pointer;
+
+  @media all and (max-width: 1024px) {
+    min-width: 180px;
+    max-width: 180px;
+  }
+
+  @media all and (max-width: 768px) {
+    min-width: 150px;
+    max-width: 150px;
+  }
+
+  &-image {
+    width: 98%;
+    margin: 0 auto;
+  }
+  &-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-between;
+    font-family: 'Exo 2';
+    height: 100%;
+
+    &-cost {
+      color: $main-green;
+      text-transform: uppercase;
+      margin: 0;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 110%;
+      @media all and (max-width: 1024px) {
+        font-size: 32px;
+      }
+      @media all and (max-width: 768px) {
+        font-size: 26px;
+      }
+    }
+    &-title {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: $main-grey;
+      margin: 10px 0;
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 110%;
+      letter-spacing: 0em;
+
+      @media all and (max-width: 1024px) {
+        font-size: 26px;
+      }
+      @media all and (max-width: 768px) {
+        font-size: 20px;
+      }
+    }
+    &-weight {
+      color: $grey;
+      font-weight: 700;
+      line-height: 20px;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 20px;
+      margin: 0;
+    }
+  }
+}

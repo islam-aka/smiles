@@ -1,0 +1,88 @@
+@import '@/styles/variables';
+
+.content {
+  &__title {
+    font-weight: 800;
+    font-size: 30px;
+    line-height: setLH(30, 28);
+    margin: 0;
+    text-transform: uppercase;
+    color: $main-grey;
+  }
+  &__form-city {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin: 24px 0 20px;
+    @media all and (max-width: 675px) {
+      align-items: start;
+      flex-direction: column;
+      margin: 18px 0;
+    }
+  }
+  &__form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 26px 0 22px;
+
+    @media all and (max-width: 500px) {
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    &:last-child {
+      margin: 0;
+    }
+    &--no-gap {
+      gap: 10px;
+    }
+  }
+  &__form-info {
+    cursor: pointer;
+    border: 1px solid #dddcda;
+    border-radius: 30px;
+    padding: 24px 24px 30px 32px;
+    margin-bottom: 18px;
+    &--checked {
+      border-color: $main-green;
+    }
+  }
+  &__form-info-check {
+    appearance: none;
+    display: block;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #dddcda;
+    margin: 0;
+    &:checked {
+      border-color: $main-green;
+      background: url('/src/assets/icons/ico-check-green-big.svg') center center no-repeat;
+    }
+    &:hover {
+      cursor: pointer;
+    }
+  }
+  &__form-info-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__form-info-country {
+    margin: 0;
+    color: $main-green;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: setLH(16, 18);
+  }
+  &__form-info-address {
+    color: $main-grey;
+    font-weight: 800;
+    font-size: 30px;
+    line-height: setLH(30, 28);
+    text-transform: uppercase;
+    margin: 0;
+    margin-bottom: 14px;
+  }
+}

@@ -1,0 +1,22 @@
+@import '@/styles/variables';
+
+.order-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 8px 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow-y: scroll;
+  height: 100%;
+  scrollbar-color: grey transparent;
+
+  img {
+    width: 50px;
+    height: auto;
+  }
+
+  &:active {
+    scrollbar-color: $hover-light-green transparent;
+  }
+}

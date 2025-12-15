@@ -1,0 +1,54 @@
+@import '@/styles/variables';
+
+.button-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #f6f6f6;
+
+  &__button {
+    border: none;
+    outline: none;
+    width: 22px;
+    height: 22px;
+
+    &.minus {
+      background: url('/src/assets/icons/ico-grey-minus.svg') center center no-repeat;
+    }
+    &.plus {
+      background: url('/src/assets/icons/ico-grey-plus.svg') center center no-repeat;
+    }
+    &.delete {
+      background: url('/src/assets/icons/ico-red-cross.svg') center center no-repeat;
+    }
+  }
+  &__count {
+    color: $main-grey;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+  }
+}
+
+//adaptive
+@media all and (max-width: 800px) {
+  .button-counter {
+    column-gap: 10px;
+    border-radius: 10px;
+    &__button {
+      width: 36px;
+      height: 36px;
+      background: #33a937;
+      border-radius: 10px;
+    }
+  }
+}
+@media all and (max-width: 768px) {
+  .button-counter {
+    height: 30px;
+    width: 92px;
+  }
+}

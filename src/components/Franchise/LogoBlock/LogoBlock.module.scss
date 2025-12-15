@@ -1,0 +1,91 @@
+@import '../../../styles/variables';
+
+.logo_block {
+  width: 100%;
+  height: 721px;
+  background: url('../../../assets/backgrounds/franchise/bg-blur-franchise.png') center/cover no-repeat;
+  position: relative;
+  z-index: 2;
+
+  &::before {
+    position: absolute;
+    content: '';
+    bottom: -200px;
+    left: 0;
+    background: url('../../../assets/backgrounds/franchise/yellow-up.svg') center/cover no-repeat;
+    width: 100%;
+    height: 336px;
+    backdrop-filter: blur(0px);
+    z-index: 1;
+    @media (width<=900px) {
+      background-size: cover;
+      bottom: -50px;
+      height: 150px;
+    }
+  }
+
+  .wrapper {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .content {
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      flex-direction: column;
+      padding-bottom: 200px;
+      .title {
+        margin: 0;
+        font-family: $ttNeoris;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 100%;
+        letter-spacing: 0;
+        color: #fff;
+      }
+
+      .subtitle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        .text {
+          font-family: $ttNeoris;
+          font-weight: 700;
+          font-size: 32px;
+          line-height: 100%;
+          letter-spacing: 0;
+          color: #fff;
+          margin: 42px 0 46px 0;
+          @media (width<=900px) {
+            font-size: 18px;
+            text-align: center;
+            margin: 56px 0 24px 0;
+          }
+        }
+      }
+    }
+    @media (width<= 900px) {
+      .title {
+        font-size: 24px;
+      }
+      .subtitle {
+        svg {
+          max-width: 280px;
+          max-height: 80px;
+          width: 100%;
+        }
+        .text {
+          font-size: 18px;
+          text-align: center;
+          margin: 56px 0 24px 0;
+        }
+      }
+    }
+  }
+}

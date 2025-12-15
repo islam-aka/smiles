@@ -1,0 +1,36 @@
+@import '@/styles/variables';
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $main-yellow;
+  color: $main-grey;
+  font-family: $exo2;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 78px;
+  padding: 12.5px 0;
+  transition: 0.3s;
+  width: 100%;
+  border: 2px solid $main-yellow;
+
+  @media all and (max-width: 560px) {
+    font-weight: 700;
+  }
+  &:hover {
+    cursor: pointer;
+    color: $main-yellow;
+    background: $main-grey;
+    border-color: $main-grey;
+  }
+  &:disabled {
+    cursor: default;
+    background: #efeeeb;
+    color: #9e9e9e;
+    border-color: #efeeeb;
+  }
+}

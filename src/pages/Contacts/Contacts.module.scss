@@ -1,0 +1,20 @@
+@import "../../styles/variables";
+
+.contact-nav {
+  margin-top: 14px;
+}
+.contact-card {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 20px;
+  column-gap: 28px;
+}
+
+//adaptive
+
+.contact-card {
+  @media all and (max-width: 1275px) {
+    justify-content: center;
+  }
+}

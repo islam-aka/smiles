@@ -1,0 +1,183 @@
+@import '../../styles/variables';
+
+.contact_nav {
+  padding-top: 15px;
+}
+
+.merch-items {
+  display: flex;
+  justify-content: flex-start;
+  row-gap: 68px;
+  column-gap: 24px;
+  flex-wrap: wrap;
+
+  @media all and (max-width: 950px) {
+    justify-content: space-around;
+  }
+}
+
+//modal
+
+.merch-modal {
+  width: 72rem;
+  min-height: 730px;
+  display: flex;
+  justify-content: space-between;
+  padding: 54px 45px 24px 68px;
+  overflow: auto;
+  &__image {
+    width: 50%;
+    margin-top: 76px;
+  }
+  &__description {
+    width: 45%;
+    min-height: 550px;
+    position: relative;
+    &-title {
+      font-weight: 800;
+      font-size: 40px;
+      text-transform: uppercase;
+      color: $main-grey;
+      margin-bottom: 10px;
+      margin-top: 0;
+    }
+    &-info {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: (16, 110);
+      color: $main-grey;
+    }
+    &-details {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      cursor: pointer;
+
+      &__title {
+        font-weight: 700;
+        font-size: 16px;
+        text-transform: uppercase;
+        color: $grey;
+        display: flex;
+        align-items: center;
+        margin-right: 7px;
+        -ms-user-select: none;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      .arrow-top {
+        width: 9px;
+      }
+      .arrow-bottom {
+        width: 9px;
+        transform: rotate(180deg);
+      }
+    }
+    &-details__content {
+      width: 18rem;
+      height: 80px;
+      background: #ffffff;
+      border: 2px solid #f7f7f7;
+      border-radius: 17px;
+      display: flex;
+      justify-content: space-around;
+      padding-top: 20px;
+      text-align: center;
+
+      &-info {
+        width: 75px;
+        &__descr {
+          font-weight: 500;
+          font-size: 16px;
+          color: $light-black;
+          margin: 0;
+        }
+        &__title {
+          font-weight: 700;
+          font-size: 16px;
+          color: $light-black;
+          margin: 0;
+        }
+      }
+    }
+    &-footer {
+      height: 68px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: absolute;
+      bottom: 24px;
+      h3 {
+        font-weight: 800;
+        font-size: 40px;
+        text-transform: uppercase;
+        color: $main-green;
+      }
+      button {
+        width: 20rem;
+        height: 68px;
+        background: $main-yellow;
+        border-style: none;
+        border-radius: 49px;
+        color: $main-grey;
+        font-weight: 700;
+        font-size: 16px;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+//adaptive
+
+.merch-items {
+  @media all and (max-width: 680px) {
+    justify-content: center;
+  }
+  @media all and (max-width: 450px) {
+    gap: 0px;
+  }
+}
+
+.merch-modal {
+  @media all and (max-width: 1150px) {
+    width: 50rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  @media all and (max-width: 800px) {
+    width: 100%;
+    padding: 50px;
+  }
+  @media all and (max-width: 500px) {
+    padding: 20px;
+  }
+  &__description {
+    @media all and (max-width: 1150px) {
+      width: 100%;
+      position: static;
+
+      &-footer {
+        position: static;
+        margin-top: 40px;
+        button {
+          @media all and (max-width: 500px) {
+            width: 74%;
+            height: 58px;
+          }
+          @media all and (max-width: 300px) {
+            height: 48px;
+          }
+        }
+      }
+    }
+    &-details__content {
+      @media all and (max-width: 500px) {
+        width: 100%;
+      }
+    }
+  }
+}

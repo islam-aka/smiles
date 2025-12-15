@@ -1,0 +1,166 @@
+@import '../../../styles/variables';
+
+.numbers {
+  width: 100%;
+
+  background: $main-green;
+  position: relative;
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 38px;
+    position: relative;
+    z-index: 3;
+  }
+
+  .left {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+
+    .slogan {
+      display: flex;
+      align-items: start;
+      justify-content: center;
+      flex-direction: column;
+      width: 100%;
+
+      svg path {
+        fill: $main-yellow;
+      }
+
+      .sub_slogan {
+        color: $main-yellow;
+        font-family: $ttNeoris;
+        font-weight: 700;
+        font-size: 64px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        margin: 18px 0 0 0;
+      }
+    }
+    .text {
+      color: white;
+      font-family: $ttNeoris;
+      font-weight: 700;
+      line-height: 120%;
+      font-size: 24px;
+    }
+  }
+
+  .right {
+    width: 60%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 40px;
+    max-height: 100vh;
+    gap: 26px;
+
+    .card_1 {
+      justify-self: end;
+      align-self: self-end;
+    }
+  }
+
+  // @media (width<=1600px) {
+  //   height: 103.2vh;
+  // }
+  @media (width<=1310px) {
+    .left {
+      width: 50%;
+
+      .slogan {
+        svg {
+          max-width: 300px;
+          width: 100%;
+        }
+        .sub_slogan {
+          color: $main-yellow;
+          font-family: $ttNeoris;
+          font-weight: 700;
+          font-size: 64px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          margin: 0;
+        }
+      }
+      .text {
+        max-width: 264px;
+        width: 100%;
+      }
+    }
+
+    .right {
+      padding: 10px;
+      gap: 10px;
+      .card_1 {
+        justify-self: end;
+        align-self: self-end;
+      }
+    }
+  }
+  @media (width<=900px) {
+    background-image: url('../../../assets/backgrounds/franchise/bg_white_mobile_2.svg');
+    background-position: center top;
+    background-size: contain;
+    background-repeat: no-repeat;
+    max-height: 1110px;
+    height: 100%;
+    padding-bottom: 100px;
+    .wrapper {
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+    }
+    .left {
+      width: 100%;
+
+      .slogan {
+        svg {
+          max-width: 300px;
+          width: 100%;
+        }
+        .sub_slogan {
+          color: $main-yellow;
+          font-family: $ttNeoris;
+          font-weight: 700;
+          font-size: 64px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          margin: 0;
+        }
+      }
+      .text {
+        font-size: 20px;
+      }
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      width: 100%;
+      padding: 0;
+      .card_1 {
+        justify-self: start;
+        align-self: flex-start;
+      }
+      .card_2 {
+        align-self: flex-end;
+      }
+      .card_3 {
+        justify-self: end;
+        align-self: flex-start;
+      }
+      .card_4 {
+        justify-self: end;
+        align-self: flex-end;
+      }
+    }
+  }
+}

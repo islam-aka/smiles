@@ -1,0 +1,50 @@
+@import "../../styles/variables";
+
+.container {
+	font-family: $ttNeoris;
+	position: absolute;
+	top: 0;
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	.oldName {
+		display: flex;
+		flex-direction: column;
+		max-width: 720px;
+		text-align: center;
+		p {
+			margin: 0;
+		}
+		&__title {
+			font-size: 40px;
+			line-height: 100%;
+			margin-bottom: 20px;
+		}
+		&__description {
+			font-size: 22px;
+			line-height: 26.4px;
+		}
+		&__domen {
+			color: $main-grey;
+		}
+		&__link {
+			margin-top: 42px;
+			
+		}
+		&__btn {
+			cursor: pointer;
+			font-family: $ttNeoris;
+			border-radius: 50px;
+			max-width: 330px;
+			padding: 25px 0;
+			width: 100%;
+			background: $secondary-yellow;
+			font-size: 16px;
+			font-weight: 600;
+			line-height: 17.6px;
+			text-align: center;
+		}
+	}
+}

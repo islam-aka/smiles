@@ -1,0 +1,68 @@
+@import '@/styles/variables';
+
+.order-tabs {
+  background: #fefefb;
+  padding: 32px 32px 40px 32px;
+  box-shadow: 0px 2px 14px rgba(175, 175, 175, 0.14);
+  border-radius: 40px;
+
+  @media all and (max-width: 600px) {
+    padding: 16px;
+    border-radius: 24px;
+  }
+
+  &__list {
+    @extend %list;
+    display: flex;
+    gap: 10px;
+  }
+  &__item {
+    background: #f6f6f6;
+    border-radius: 18px;
+    width: 140px;
+    padding: 18px 0;
+    text-align: center;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    &.active {
+      background: $main-green;
+      .order-tabs__title {
+        color: #fff;
+      }
+    }
+    &:hover {
+      cursor: pointer;
+    }
+  }
+  &__img {
+    width: 74px;
+    margin: 0 auto;
+    svg {
+      transition: 0.3s;
+      fill: $main-green;
+    }
+    &.active svg {
+      fill: #f6f6f6;
+    }
+  }
+  &__title {
+    margin: 0;
+    color: $grey;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}
+.order-content {
+  &__list {
+    @extend %list;
+  }
+  &__item {
+    display: none;
+    &.active {
+      display: block;
+    }
+  }
+}

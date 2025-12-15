@@ -1,0 +1,15 @@
+.container {
+  position: relative;
+  padding-top: 90px;
+
+  &__close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    z-index: 1;
+    display: none;
+    path {
+      stroke: red;
+    }
+  }
+}

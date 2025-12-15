@@ -1,0 +1,201 @@
+@import '../../../styles/variables';
+
+.flex_point {
+  width: 100vw;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: $main-green;
+  gap: 36px;
+  z-index: 2;
+
+  &::before {
+    position: absolute;
+    content: '';
+    top: -192px;
+    left: 0;
+    width: 100%;
+    height: 384px;
+    background-image: url('../../../assets/backgrounds/franchise/green-up.svg');
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+    z-index: -1;
+    @media (width<=900px) {
+      top: -100px;
+      height: 150px;
+    }
+  }
+
+  .text_area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: $ttNeoris;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    gap: 40px;
+
+    .title {
+      font-size: 106px;
+      line-height: 100%;
+      margin: 0;
+      @media (width<=900px) {
+        font-size: 48px;
+      }
+    }
+
+    .subtitle {
+      font-size: 24px;
+      line-height: 120%;
+      margin: 0;
+      max-width: 530px;
+      width: 100%;
+      @media (width<=900px) {
+        font-size: 20px;
+      }
+    }
+  }
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .cards {
+      display: grid;
+      grid-template-rows: repeat(2, 1fr);
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        'top-right top-left'
+        'bottom-left bottom-right';
+      width: 100%;
+      background-image: url('../../../assets/backgrounds/franchise/bg-burger.svg');
+      background-repeat: no-repeat;
+      background-position: center top;
+      color: #fff;
+      justify-content: center;
+      gap: 200px 400px;
+      position: relative;
+      z-index: 3;
+      @media (width <= 900px) {
+        grid-template-columns: 1fr;
+        grid-template-rows: 164px 182px 180px 144px 154px;
+        gap: 20px;
+        // height: 100vh;
+        background-position: center center;
+        background-size: contain;
+        grid-template-areas: unset;
+      }
+      .point_1 {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        max-width: 429px;
+        height: 250px;
+        display: flex;
+        align-items: end;
+        justify-self: end;
+        @media (width <= 900px) {
+          grid-column: 1/2;
+          grid-row: 1/2;
+          align-items: center;
+          align-self: unset;
+          justify-content: center;
+          justify-self: unset;
+          padding: 0 20px;
+          max-height: unset;
+          height: auto;
+        }
+      }
+
+      .point_2 {
+        grid-column: 2/3;
+        grid-row: 1/2;
+        max-width: 430px;
+        height: 225px;
+        height: 100%;
+        display: flex;
+        align-items: end;
+        justify-self: end;
+        @media (width <= 900px) {
+          grid-column: 1/2;
+          grid-row: 2/3;
+          align-items: center;
+          align-self: flex-start;
+          justify-content: center;
+          justify-self: center;
+          padding: 20px;
+          max-height: fit-content;
+        }
+      }
+
+      .point_3 {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        max-width: 430px;
+        max-height: 196px;
+        height: 100%;
+        display: flex;
+        align-items: start;
+        justify-self: end;
+        @media (width <= 900px) {
+          grid-column: 1/2;
+          grid-row: 4 / 5;
+          align-items: center;
+          align-self: flex-end;
+          justify-content: center;
+          justify-self: center;
+          padding: 20px;
+          max-height: fit-content;
+        }
+      }
+
+      .point_4 {
+        grid-column: 2/3;
+        grid-row: 2/3;
+        max-width: 430px;
+        max-height: 211px;
+        height: 100%;
+        display: flex;
+        align-items: start;
+        justify-self: start;
+        @media (width <= 900px) {
+          grid-column: 1/2;
+          grid-row: 5 / 6;
+          align-items: center;
+          align-self: flex-start;
+          justify-content: center;
+          justify-self: center;
+          padding: 20px;
+          max-height: fit-content;
+        }
+      }
+    }
+  }
+
+  @media (width <= 900px) {
+    padding: 10px 0;
+    .wrapper {
+      .cards {
+        background-image: none;
+        .point_2 {
+          position: relative;
+        }
+        .burger_img {
+          position: absolute;
+          width: 300px;
+          height: 322px;
+          top: 334px;
+          left: 50%;
+          transform: translate(-50%);
+          z-index: 2;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+}

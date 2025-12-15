@@ -1,0 +1,72 @@
+@import '@/styles/variables';
+
+.nutritional {
+  margin-bottom: 10px;
+  padding: 0 22px;
+  @media all and (max-width: 768px) {
+    padding: 0 12px;
+  }
+  &__title {
+    color: #8e8e8e;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: setLH(16, 19);
+    position: relative;
+    &:after {
+      content: '';
+      right: -20px;
+      top: 50%;
+      transform: translateY(-50%);
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      transform-origin: center;
+      background: url('/src/assets/icons/ico-arrow-top.svg') center center no-repeat;
+    }
+    &.active:after {
+      transform: rotate(180deg);
+      top: 20%;
+    }
+    &:hover {
+      cursor: pointer;
+    }
+  }
+  &__list {
+    height: 0px;
+    overflow: hidden;
+    @extend %list;
+    display: flex;
+    padding: 0;
+    background: #fff;
+    border: 2px solid #f7f7f7;
+    border-radius: 17px;
+    transition: 0.5s;
+    opacity: 0;
+    transform-origin: center;
+    &.active {
+      overflow-x: scroll;
+      margin-top: 10px;
+      height: 93px;
+      padding: 14px 10px;
+      opacity: 1;
+    }
+  }
+  &__item {
+    padding: 10px 18px;
+  }
+  &__item-title {
+    margin: 0;
+    color: #454545;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: setLH(16, 18);
+    margin-bottom: 4px;
+  }
+  &__item-value {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: setLH(16, 18);
+    color: #454545;
+  }
+}

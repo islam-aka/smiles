@@ -1,0 +1,242 @@
+@import '../../styles/variables';
+
+.header {
+  position: fixed;
+  top: 0;
+  z-index: 7;
+  width: 100%;
+  padding: 15px 0;
+  background: #fff;
+  box-shadow: 0px 0px 16px 0px rgba(170, 170, 170, 0.3);
+
+  &__popup {
+    z-index: 10;
+    position: absolute;
+    top: 135%;
+    left: 50px;
+  }
+
+  &__container {
+    position: relative;
+    z-index: 5;
+  }
+
+  &__wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    min-width: 300px;
+    gap: 18px;
+
+    .franchise {
+      color: $main-green;
+      font-family: $ttNeoris;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+  }
+
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  &__lang-button {
+    font-size: 14px;
+    color: #9e9e9e;
+    text-transform: uppercase;
+    font-weight: 600;
+
+    &--active {
+      color: $main-green;
+    }
+
+    &:first-child {
+      margin-right: 10px;
+      position: relative;
+
+      &:after {
+        content: '';
+        width: 1px;
+        height: 12px;
+        background: #9e9e9e;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: -5px;
+      }
+    }
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+
+  &__signin {
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    outline: none;
+    background: #f7f7f7;
+    padding: 13.5px 24px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    transition: 0.3s;
+
+    &:hover {
+      cursor: pointer;
+      box-shadow: 0 0 5px rgba(black, 0.2);
+    }
+  }
+
+  &__profile {
+    text-decoration: none;
+    padding: 11px 18px 11px 34px;
+    color: $main-grey;
+    background: #f6f6f6;
+    transition: 0.3s;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 1px solid transparent;
+    position: relative;
+
+    &:hover {
+      cursor: pointer;
+      border-color: $main-yellow;
+    }
+
+    &:before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 5px;
+      transform: translateY(-50%);
+      height: 24px;
+      width: 24px;
+      background: url('/src/assets/icons/ico-profile.svg') center center no-repeat;
+    }
+  }
+
+  &__cart {
+    background-color: $main-yellow;
+    color: $main-grey;
+
+    &:before {
+      background: url('/src/assets/icons/icon-basket.svg') center center no-repeat;
+    }
+
+    &-count {
+      color: #000;
+      background: $main-green;
+    }
+  }
+
+  &__merch {
+    background-color: $main-green;
+    color: #fff;
+    display: flex;
+
+    &:before {
+      background-color: $main-yellow;
+      background: url('../../assets/icons/icon-basket-merch.svg') center center no-repeat;
+    }
+
+    &-countMerch {
+      background-color: #fff;
+      background: $main-yellow;
+      color: $main-grey;
+    }
+  }
+
+  &__cart,
+  &__merch {
+    opacity: 1;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 13.5px 24px 13.5px 38px;
+    position: relative;
+    border-radius: 50px;
+    font-family: 'Exo 2';
+    line-height: 17px;
+    letter-spacing: 0em;
+    text-align: left;
+    text-transform: uppercase;
+
+    &:before {
+      content: '';
+      width: 16px;
+      height: 16px;
+      position: absolute;
+      top: 50%;
+      left: 15px;
+      transform: translateY(-50%);
+    }
+
+    &-count,
+    &-countMerch {
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      text-align: center;
+      line-height: 20px;
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+    }
+  }
+}
+
+.address {
+  &__button-wrap {
+    display: flex;
+    gap: 24px;
+  }
+
+  &__another {
+    margin-top: 10px;
+    border: none;
+    background: #f5f5f5;
+    border-radius: 50px;
+    color: $grey;
+    font-family: $exo2;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8.5px 0;
+    display: block;
+    text-align: center;
+    width: 100%;
+  }
+}
+
+.header__mobile {
+  display: none;
+}
+
+//adaptive
+
+@media all and (max-width: 900px) {
+  .header {
+    display: none;
+  }
+
+  .header__mobile {
+    display: block;
+    position: relative;
+    z-index: 7;
+  }
+}

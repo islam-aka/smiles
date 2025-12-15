@@ -1,0 +1,17 @@
+{
+  "trailingComma": "none",
+  "bracketSpacing": true,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "bracketSameLine": true,
+  "printWidth": 120,
+  "overrides": [
+    {
+      "files": "*.html",
+      "options": {
+        "printWidth": 200,
+        "proseWrap": "never"
+      }
+    }
+  ]
+}

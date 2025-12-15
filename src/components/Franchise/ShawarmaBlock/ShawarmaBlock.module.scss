@@ -1,0 +1,108 @@
+@import '../../../styles/variables';
+
+.shawarma {
+  background: $main-yellow;
+  height: 100vh;
+  scroll-behavior: smooth;
+  width: 200vw;
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+    position: sticky;
+    top: 0px;
+  }
+
+  .first_slide {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    width: 75vw;
+    color: $main-green;
+    font-family: $ttNeoris;
+    font-weight: 700;
+    gap: 94px;
+    margin-left: 15vw;
+
+    .title {
+      font-size: 110px;
+      line-height: 100%;
+      max-width: 852px;
+      margin: 0;
+    }
+
+    .text {
+      font-size: 24px;
+      line-height: 130%;
+      max-width: 505px;
+      margin: 0;
+    }
+    @media (width<=900px) {
+      .title {
+        font-size: 42px;
+      }
+      .text {
+        font-size: 20px;
+      }
+    }
+  }
+
+  .shawarma_slide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 100vw;
+    height: 100vh;
+    background: $main-yellow;
+    .shawarma_image {
+      object-fit: cover;
+    }
+    @media (width<=900px) {
+      min-width: 300vw;
+    }
+  }
+
+  .second_slide {
+    background: $main-yellow;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    min-width: 86vw;
+    color: $main-green;
+    font-family: $ttNeoris;
+    font-weight: 700;
+    padding-left: 14vw;
+    height: 100%;
+    @media (width<=900px) {
+      padding-left: 0;
+      padding-right: 14vw;
+    }
+    .wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 84px;
+      background: $main-yellow;
+
+      .title {
+        font-size: 42px;
+        line-height: 120%;
+        max-width: 694px;
+        letter-spacing: -0.02em;
+        margin: 0;
+        text-align: center;
+      }
+      @media (width<=900px) {
+        padding-left: 0;
+        .title {
+          max-width: 375px;
+          font-size: 24px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+@import '@/styles/variables';
+
+.address {
+  height: 184px;
+  width: 440px;
+  border-radius: 30px;
+  background-color: rgb(255, 255, 255);
+  padding: 24px;
+  &__title {
+    color: rgba(87, 87, 87, 1);
+    text-transform: uppercase;
+    font-weight: 800;
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+  &__btn {
+    display: flex;
+    justify-content: space-between;
+    &-left,
+    &-right {
+      height: 58px;
+      width: 190px;
+      border: 2px solid $main-yellow;
+      border-radius: 78px;
+      color: rgba(87, 87, 87, 1);
+      text-transform: uppercase;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 600;
+      cursor: pointer;
+      background-color: rgba(255, 255, 255, 1);
+      &:hover {
+        background-color: $main-grey;
+        color: $main-yellow;
+      }
+    }
+    &-left {
+      background-color: rgb(255, 255, 255);
+      border-color: $main-yellow;
+    }
+  }
+}

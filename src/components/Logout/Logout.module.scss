@@ -1,0 +1,77 @@
+@import '../../styles/variables';
+
+.logout {
+  padding: 32px 32px 28px;
+  width: 400px;
+  background-color: white;
+  border-radius: 20px;
+  @media all and (max-width: 450px) {
+    width: 300px;
+    padding: 16px;
+  }
+  @media all and (max-width: 350px) {
+    width: 270px;
+  }
+
+  &__title {
+    margin: 0 0 57px;
+    text-transform: uppercase;
+    position: relative;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    color: $main-grey;
+    &:after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 54px;
+      height: 25px;
+      background: url('/src/assets/icons/ico-logout-sad.svg') center center no-repeat;
+      background-size: contain;
+      @media all and (max-width: 450px) {
+        bottom: -30px;
+      }
+    }
+    @media all and (max-width: 450px) {
+      font-size: 24px;
+    }
+  }
+  &__buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    @media all and (max-width: 450px) {
+      justify-content: space-between;
+    }
+  }
+  &__button {
+    color: $main-grey;
+    font-size: 18px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+    display: block;
+    width: 100%;
+    border: none;
+    background: $main-yellow;
+    padding: 19px 0;
+    border-radius: 78px;
+    transition: 0.3s;
+    @media all and (max-width: 450px) {
+      padding: 14px 0;
+      font-size: 16px;
+      width: 120px;
+    }
+    &.rounded {
+      background: #fff;
+      border: 2px solid $main-yellow;
+    }
+    &:hover {
+      cursor: pointer;
+      box-shadow: 0 0 5px rgba(black, 0.4);
+    }
+  }
+}

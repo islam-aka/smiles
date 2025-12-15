@@ -1,0 +1,139 @@
+@import '../../styles/variables';
+.open {
+  padding: 40px;
+  animation: all 0.4s linear;
+  height: auto;
+
+  .title {
+    margin-bottom: 20px;
+  }
+}
+
+.close {
+  animation: closes 0.4s linear;
+  padding: 40px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  height: auto;
+}
+
+.open,
+.close {
+  background-color: #fff;
+  border-radius: 30px;
+  transition: all 1s ease-out;
+  overflow: hidden;
+  @media all and (max-width: 998px) {
+    // padding: 24px;
+  }
+
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h3 {
+      font-family: 'Exo 2';
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 19.8px;
+      text-align: left;
+
+      margin: 0;
+      @media all and (max-width: 768px) {
+        font-size: 16px;
+      }
+    }
+  }
+  .text {
+    p {
+      margin-bottom: 20px;
+      font-family: 'Exo 2';
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 110%;
+      margin: 0 0 20px 0;
+      @media all and (max-width: 768px) {
+        font-size: 16px;
+      }
+
+      a {
+        text-decoration: none;
+      }
+    }
+
+    ul,
+    ol {
+      font-family: 'Exo 2';
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 110%;
+      padding-left: 32px;
+      @media all and (max-width: 768px) {
+        font-size: 16px;
+      }
+    }
+  }
+  .accordion {
+    animation: accordionOpen 0.4s ease-in-out;
+    height: auto;
+  }
+  .accordion__none {
+    animation: accordionClose 0.4s ease-in-out;
+    overflow: hidden;
+    height: 0;
+  }
+}
+
+//
+@keyframes opens {
+  from {
+    height: 100px;
+  }
+  to {
+    height: 100%;
+  }
+}
+@keyframes closes {
+  from {
+    height: 100%;
+  }
+  to {
+    height: 100px;
+  }
+}
+//
+@keyframes accordionOpen {
+  from {
+    height: 0;
+  }
+  to {
+    height: 100%;
+  }
+}
+@keyframes accordionClose {
+  from {
+    height: 100%;
+  }
+  to {
+    height: 0;
+  }
+}
+
+.arrowTop,
+.arrowBottom {
+  margin-left: 16px;
+  width: 8px;
+  height: 8px;
+  border-left: 1px solid #000;
+  border-bottom: 1px solid #000;
+  margin-top: 5px;
+  transition: all 0.2s linear;
+}
+.arrowTop {
+  transform: rotate(135deg);
+}
+.arrowBottom {
+  transform: rotate(-45deg);
+}

@@ -1,0 +1,70 @@
+@import '@/styles/variables';
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  &__left {
+    margin-left: 12px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid $light-grey;
+  }
+  &__img {
+    min-width: 60px;
+    max-width: 62px;
+    height: 62px;
+  }
+  &__title {
+    margin: 0;
+    color: $main-grey;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: setLH(16, 19);
+    text-transform: uppercase;
+  }
+  &__subtitle {
+    color: $text-grey;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: $grey;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 110%;
+    margin-top: 5px;
+  }
+  &__circle {
+    background-color: $main-green;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+  }
+  &__change {
+    font-family: 'Exo 2';
+    font-size: 12px;
+    font-weight: 500;
+    line-height: setLH(12, 14.4);
+    background-color: #f5f5f5;
+    padding: 4px;
+    border-radius: 5px;
+  }
+  &__addition {
+    background: #f5f5f5;
+    padding: 0 5px;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: setLH(12, 14);
+  }
+  &__cost {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: setLH(16, 19);
+    color: $main-grey;
+    text-transform: uppercase;
+  }
+}

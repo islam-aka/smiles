@@ -1,0 +1,28 @@
+.cardlist {
+  list-style: none;
+  margin: 64px 0 140px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 48px;
+
+  @media screen and (max-width: 1300px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media screen and (max-width: 975px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media screen and (max-width: 620px) {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  @media screen and (max-width: 768px) {
+    margin-top: 42px;
+    margin-bottom: 38px;
+    gap: 20px;
+  }
+}

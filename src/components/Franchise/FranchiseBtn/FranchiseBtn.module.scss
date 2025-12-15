@@ -1,0 +1,60 @@
+@import '../../../styles/variables';
+
+.anchor_bnt {
+  background: $secondary-yellow;
+  padding: 16px 24px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+
+  span {
+    text-transform: uppercase;
+    font-family: $ttNeoris;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -0.04em;
+    color: #000;
+  }
+}
+
+.beeline {
+  background: $light-black;
+  padding: 16px 24px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+  color: $main-yellow;
+
+  span {
+    text-transform: uppercase;
+    font-family: $ttNeoris;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -1%;
+  }
+}
+
+@media (width<=900px) {
+  .anchor_bnt {
+    padding: 18px;
+    border-radius: 50px;
+    span {
+      font-size: 12px;
+    }
+  }
+
+  .beeline {
+    padding: 18px;
+    span {
+      font-size: 12px;
+    }
+  }
+}

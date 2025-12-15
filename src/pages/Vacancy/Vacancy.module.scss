@@ -1,0 +1,53 @@
+@import '../../styles/variables';
+
+.vacancy_nav {
+  margin-top: 15.5px;
+}
+.banners-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  flex-wrap: wrap;
+  row-gap: 32px;
+  @media all and (max-width: 1300px) {
+    column-gap: 2rem;
+    row-gap: 2rem;
+    justify-content: center;
+  }
+}
+
+.vacancy-card {
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: space-between;
+
+  @media all and (max-width: 1300px) {
+    column-gap: 2rem;
+    row-gap: 2rem;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info__vacancy {
+    width: 100%;
+  }
+
+  > :first-child {
+    width: 50rem;
+    @media all and (max-width: 1300px) {
+      width: 39.125rem;
+    }
+    @media all and (max-width: 710px) {
+      width: 100%;
+    }
+  }
+  > :nth-child(2) {
+    width: 460px;
+
+    @media all and (max-width: 1300px) {
+      max-width: 626px;
+      width: 100%;
+    }
+  }
+}

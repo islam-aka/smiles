@@ -1,0 +1,17 @@
+@import "../../styles/variables";
+
+.order {
+  background-color: $bg-light-grey;
+  margin-top: 14.5px;
+  &__main {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 32px;
+    &-left {
+      flex-grow: 1;
+      display: grid;
+      gap: 30px;
+    }
+  }
+}

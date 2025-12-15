@@ -1,0 +1,68 @@
+@import '../../styles/variables';
+
+.container {
+  height: 0;
+  width: 100%;
+}
+
+.devider,
+.deviderOrder {
+  background: $main-green;
+  padding: 9px 16px;
+  text-align: center;
+  color: #fff;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  @media all and (max-width: 615px) {
+    border-radius: 0;
+  }
+  @media all and (max-width: 615px) {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 24px;
+  }
+
+  &:before,
+  &:after {
+    content: '';
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    border-radius: 12px;
+    transform-origin: center;
+    transform: translateY(-50%) rotate(45deg);
+    position: absolute;
+    top: 50%;
+  }
+  &:before {
+    left: -34px;
+    @media all and (max-width: 768px) {
+      left: -30px;
+    }
+  }
+  &:after {
+    right: -34px;
+  }
+}
+
+.deviderOrder {
+  &:before,
+  &:after {
+    background: $light-grey;
+  }
+}
+@media screen and (max-width: 768px) {
+  .devider {
+    font-size: 24px;
+  }
+}
+@media screen and (max-width: 374px) {
+  .devider {
+    font-size: 18px;
+  }
+}

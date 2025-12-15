@@ -1,0 +1,54 @@
+@import '@/styles/variables';
+
+.order-cardMerch {
+  max-height: 540px !important;
+  min-height: 540px !important;
+}
+.order-card,
+.order-cardActive {
+  max-height: 750px;
+  min-height: 700px;
+
+  @media all and (max-width: 660px) {
+    max-height: 680px;
+    min-height: 300px;
+  }
+}
+
+.order-card,
+.order-cardMerch,
+.order-cardActive {
+  display: flex;
+  flex-direction: column;
+  width: 395px;
+  background: #fff;
+  padding-top: 18px;
+  overflow: hidden;
+  box-shadow: 0px 4px 20px rgba(91, 91, 91, 0.14);
+  border-radius: 30px;
+
+  .done {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    svg {
+      width: 206px;
+    }
+
+    h3 {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 110%;
+      text-transform: uppercase;
+    }
+  }
+  &-bottom {
+    position: relative;
+    z-index: 2;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+}

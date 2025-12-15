@@ -1,0 +1,171 @@
+@import '@/styles/variables';
+
+.orderMap {
+  position: relative;
+  z-index: 100;
+  width: 900px;
+  max-height: 640px;
+  min-height: 640px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background-color: white;
+  border-radius: 20px;
+
+  @media all and (max-width: 1100px) {
+    width: 900px;
+  }
+  @media all and (max-width: 992px) {
+    width: 700px;
+    min-height: 580px;
+  }
+  @media all and (max-width: 780px) {
+    padding: 16px 8px;
+    border-radius: 0;
+    max-height: 100%;
+    width: 100vw;
+    height: 100vh;
+    padding: 0;
+  }
+
+  &__close {
+    cursor: pointer;
+    position: absolute;
+    top: 38px;
+    right: 20px;
+    width: 17px;
+    height: 17px;
+
+    @media all and (max-width: 780px) {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 20px;
+    }
+
+    svg {
+      height: 17px;
+      width: 17px;
+
+      path {
+        stroke: $grey;
+        @media all and (max-width: 780px) {
+          stroke: $dark-green;
+        }
+      }
+    }
+    @media all and (max-width: 780px) {
+      top: 20px;
+      z-index: 1;
+      background-color: $bg-light-grey;
+    }
+  }
+
+  &__title {
+    margin: 16px 0 12px;
+    color: $main-grey;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 100%;
+    text-transform: uppercase;
+
+    @media all and (max-width: 992px) {
+      margin: 6px 0;
+    }
+
+    @media all and (max-width: 780px) {
+      display: none;
+    }
+  }
+
+  &__subtitle {
+    max-width: 485px;
+    color: $main-grey;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 110%;
+    margin: 0 0 24px 0;
+
+    @media all and (max-width: 992px) {
+      margin: 0 0 12px 0;
+    }
+
+    @media all and (max-width: 780px) {
+      display: none;
+    }
+  }
+  &__maps {
+    width: 100%;
+
+    // background-color: rgb(240 240 240 / 91%);
+    @media all and (max-width: 992px) {
+      height: 350px;
+    }
+    @media all and (max-width: 780px) {
+      height: 280px;
+    }
+  }
+  &__add {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    @media all and (max-width: 510px) {
+      flex-wrap: wrap;
+    }
+    @media all and (max-width: 450px) {
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    &-btn {
+      cursor: pointer;
+      text-transform: uppercase;
+      font-family: 'Exo 2';
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 110%;
+      background: $secondary-yellow;
+      padding: 15px 23px;
+      border-radius: 49px;
+      @media all and (max-width: 510px) {
+        width: 100%;
+      }
+    }
+    &-btn:disabled {
+      cursor: default;
+      color: $text-grey;
+      background: $light-grey;
+    }
+  }
+  &__info {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    grid-template-columns: 3fr 1fr;
+
+    @media all and (max-width: 780px) {
+      width: 100%;
+      position: fixed;
+      bottom: 16px;
+      padding: 0 16px;
+    }
+    button {
+      @media all and (max-width: 780px) {
+        max-width: 400px !important;
+        width: 100% !important;
+        padding: 16px !important;
+        margin: 0 auto;
+      }
+    }
+  }
+  &__text {
+    display: block;
+    width: 100%;
+
+    @media all and (max-width: 780px) {
+      display: none;
+    }
+  }
+}

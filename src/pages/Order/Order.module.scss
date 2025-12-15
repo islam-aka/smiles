@@ -1,0 +1,60 @@
+@import '../../styles/variables';
+
+.container {
+  max-width: 1280px;
+  padding: 14.5px 20px 0 20px;
+  background-color: $bg-light-grey;
+  margin: 0 auto;
+  position: relative;
+
+  @media all and (max-width: 615px) {
+    padding: 0 5px;
+  }
+
+  .order {
+    &__main {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-top: 32px;
+      margin-bottom: 48px;
+
+      @media all and (max-width: 1024px) {
+        margin-bottom: 32px;
+        flex-direction: column;
+      }
+
+      @media all and (max-width: 600px) {
+        margin-bottom: 16px;
+      }
+
+      .order {
+        display: grid;
+        gap: 30px;
+
+        @media all and (max-width: 1100px) {
+          gap: 16px;
+          width: 100%;
+        }
+      }
+      .order__cost {
+        display: block;
+        position: sticky;
+        top: 80px;
+        @media all and (max-width: 1024px) {
+          display: none;
+        }
+      }
+    }
+  }
+  .order__cost-mobile {
+    display: none;
+    @media all and (max-width: 1024px) {
+      margin-top: 32px;
+      display: block;
+    }
+    @media all and (max-width: 600px) {
+      margin-top: 16px;
+    }
+  }
+}

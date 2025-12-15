@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+.App {
+  background: #fff;
+}
+
+.App.bg {
+  background: #f6f6f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+
+*::-webkit-scrollbar-track {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+*::-webkit-scrollbar-button:single-button:vertical:decrement {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+
+*::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+/* Down */
+*::-webkit-scrollbar-button:single-button:vertical:increment {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+
+*::-webkit-scrollbar-button:vertical:single-button:increment:hover {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+*::-webkit-scrollbar-button:single-button {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+/* Up */
+*::-webkit-scrollbar-button:single-button:vertical:decrement {
+  border-color: transparent;
+  background-color: transparent;
+  display: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Exo 2', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.headerHide {
+  margin: 0;
+  width: 100%;
+  height: 74px;
+  background-color: rgba(0, 0, 0, 0.37);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 32;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: #f6f6f6;
+}
+
+.wrapper.main {
+  background: #fff;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.over-hidden {
+  overflow-y: hidden;
+}
+
+@media screen and (max-width: 1300px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+.pac-container.pac-logo {
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 600;
+  line-height: 1.2;
+  max-width: 500px;
+  width: 100% !important;
+  border: none;
+  outline: none;
+  transform: translate(-20px, 25px);
+}
+
+.pac-item,
+.pac-item-query {
+  color: #575757;
+}
+
+.pac-item:hover {
+  background: #f6f6f6;
+}
+
+div.pac-container.pac-logo:after {
+  display: none;
+}
+
+/* custom swiper */
+
+.swiper-backface-hidden .swiper-slide {
+  margin: auto;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: 30px !important;
+  height: 30px !important;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  background-image: url('/src/assets/icons/Union.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #454545;
+  font-size: 16px !important;
+  font-weight: bold;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px -4px 10px 0px #5e5e5e26;
+  border-radius: 40px;
+  background-color: #f6f6f6;
+}
+
+.ymaps-2-1-79-copyrights-pane {
+  display: none;
+}
+
+@font-face {
+  font-family: 'TT Neoris';
+  src: url('../assets/fonts/TTNeoris/TT_Neoris_Black.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Neoris';
+  src: url('../assets/fonts/TTNeoris/TT_Neoris_Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Neoris';
+  src: url('../assets/fonts/TTNeoris/TT_Neoris_Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../assets/fonts/Montserrat/Montserrat-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../assets/fonts/Montserrat/Montserrat-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+}

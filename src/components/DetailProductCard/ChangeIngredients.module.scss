@@ -1,0 +1,138 @@
+@import "../../styles/_variables.scss";
+
+.container {
+  padding: 20px 40px 0;
+  border-radius: 40px;
+  -webkit-box-shadow: -8px 0px 16.3px 0px #93939321;
+  -moz-box-shadow: -8px 0px 16.3px 0px #93939321;
+  box-shadow: -8px 0px 16.3px 0px #93939321;
+  background: #fff;
+  height: 100%;
+  left: -2px;
+  position: absolute;
+  width: 100%;
+
+  .change {
+    margin-top: 24px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+    overflow: scroll;
+    position: relative;
+    max-height: 380px;
+  }
+
+  h3 {
+    padding: 0;
+    margin: 0px;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: setLH(40, 42);
+    color: $main-grey;
+    margin-bottom: 10px;
+  }
+
+  .item {
+    max-height: 90px;
+    position: relative;
+    border-radius: 20px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 22% 50% 22%;
+    justify-content: space-between;
+    align-items: center;
+    background: $bg-light-grey;
+
+    img {
+      width: 90%;
+      margin-right: auto;
+    }
+
+    &__title {
+      color: $main-grey;
+      font-family: 'Exo 2';
+      font-size: 24px;
+      font-weight: 800;
+      line-height: setLH(24, 24);
+    }
+
+    &__free {
+      color: $main-green;
+      font-family: 'Exo 2';
+      font-size: 16px;
+      font-weight: 700;
+      line-height: setLH(17.6, 16);
+    }
+
+    &__radio-button {
+      position: absolute;
+      right: 24px;
+      width: 18px;
+      height: 18px;
+
+      input[type='radio'] {
+        cursor: pointer;
+        position: relative;
+        height: 22px;
+        width: 22px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        outline: none;
+      }
+
+      input[type='radio']::before {
+        cursor: pointer;
+        content: '';
+        position: absolute;
+        top: 25%;
+        left: 25%;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        background-color: white;
+        border: 2px solid $main-green;
+      }
+      
+      input[type='radio']:checked::after {
+        cursor: pointer;
+        content: '';
+        position: absolute;
+        top: 25%;
+        left: 25%;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background-color: $main-green;
+        transform: translate(-50%, -50%);
+        visibility: visible;
+      }
+    }
+   
+    p {
+      margin: 0;
+    }
+  }
+}
+
+.exit {
+  position: absolute;
+  cursor: pointer;
+  top: 18px;
+  left: 3%;
+  top: 36px;
+  width: 12px;
+  height: 12px;
+  border-left: 2px solid $main-grey;
+  border-top: 2px solid $main-grey;
+  transform: rotate(-40deg);
+}
+.btn {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 14px 40px;
+}

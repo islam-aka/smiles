@@ -1,0 +1,104 @@
+@import '../../../styles/variables';
+
+.values {
+  background: $secondary-yellow;
+  width: 100%;
+  // height: 100%;
+  height: 960px;
+  font-family: $ttNeoris;
+  font-weight: 700;
+  position: relative;
+
+  .wrapper {
+    padding: 100px 38px;
+    background-image: url('../../../assets/icons/franchise/ico-franchise-bg.svg');
+    background-repeat: no-repeat;
+    background-position: center left;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+
+    .text_area {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+
+      .title {
+        color: $main-green;
+        font-size: 106px;
+        margin: 0;
+        text-align: center;
+      }
+
+      .subtitle {
+        font-size: 24px;
+        color: $main-grey;
+        max-width: 460px;
+        text-align: center;
+      }
+    }
+    @media (width<=900px) {
+      padding: 0;
+      background-size: contain;
+      .text_area {
+        flex-direction: column-reverse;
+        .title {
+          font-size: 48px;
+          margin: 20px 0 32px;
+        }
+        .subtitle {
+          margin: 0;
+          font-size: 20px;
+        }
+      }
+    }
+
+    .cards {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      @media (width<=900px) {
+        // flex-wrap: wrap;
+        // justify-content: space-evenly;
+        // align-content: space-evenly;
+        display: grid;
+        grid-template-columns: repeat(2, 160px);
+        grid-template-rows: repeat(2, 200px);
+        // grid-template-columns: repeat(2, 1fr);
+        // grid-template-rows: repeat(2, 1fr);
+        width: 100%;
+        height: 450px;
+      }
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -102px;
+    left: 0;
+    background-image: url('../../../assets/backgrounds/franchise/yellow-down.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 382px;
+    z-index: 1;
+  }
+  @media (width<=900px) {
+    height: unset;
+    padding: 40px 20px;
+
+    &::after {
+      height: 150px;
+      background-size: cover;
+      bottom: -50px;
+    }
+  }
+}

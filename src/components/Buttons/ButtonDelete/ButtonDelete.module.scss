@@ -1,0 +1,26 @@
+@import '@/styles/variables';
+
+.clear-btn {
+  border: none;
+  outline: none;
+  background: none;
+  font-family: $exo2;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: setLH(16, 19.2);
+  color: #9e9e9e;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  .trash {
+    fill: #9e9e9e;
+  }
+  &:hover {
+    color: #e83131;
+    cursor: pointer;
+    .trash {
+      fill: #e83131;
+    }
+  }
+}

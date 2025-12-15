@@ -1,0 +1,29 @@
+@import '@/styles/variables';
+
+.image-item {
+  box-sizing: border-box;
+  background: #f8f8f8;
+  border-radius: 16px;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  &__quantity {
+    background: $main-green;
+    color: #fff;
+    display: inline-block;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    text-align: center;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: setLH(12, 18);
+  }
+  img {
+    object-fit: contain;
+    height: 100%;
+  }
+}

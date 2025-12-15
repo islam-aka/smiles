@@ -1,0 +1,80 @@
+@import '../../styles/variables';
+
+.running-line {
+  background: $main-yellow;
+  overflow: hidden;
+  position: relative;
+  span > span {
+    display: inline-block;
+    padding: 11px 28px;
+    position: relative;
+    text-transform: uppercase;
+    color: $main-grey;
+    font-family: 'Exo 2';
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 110%;
+
+    &:after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: -7px;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      background: url('/src/assets/icons/ico-running-line-devider.svg');
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .running-line {
+    span > span {
+      padding: 11px 50px;
+    }
+  }
+}
+//   div {
+//     display: flex;
+//     align-items: center;
+//     overflow: hidden;
+//     width: 50%;
+//     height: 42px;
+//     transform: translate(100%, 0);
+
+//     p {
+//       color: $main-grey;
+//       text-transform: uppercase;
+//       white-space: nowrap;
+//     }
+//   }
+
+//   $duration: 10s;
+
+//   .running-line__part {
+//     display: flex;
+//     align-items: center;
+//     position: absolute;
+//     gap: 70px;
+//     top: 0;
+//     right: 0;
+//     animation: ticker $duration infinite linear forwards;
+//     &:last-child() {
+//       animation: $duration ticker calc($duration/2) infinite linear forwards;
+//     }
+//   }
+// }
+
+// @keyframes ticker {
+//   0% {
+//     transform: translate(100%, 0);
+//   }
+
+//   50% {
+//     transform: translate(0, 0);
+//   }
+
+//   100% {
+//     transform: translate(-100%, 0);
+//   }
+// }

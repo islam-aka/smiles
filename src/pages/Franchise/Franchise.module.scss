@@ -1,0 +1,30 @@
+@import '../../styles/variables';
+
+.franchise {
+  .star_wrapper {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .star {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+
+    @media (width<=1600px) {
+      top: 1.9%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    @media (width<=1440px) {
+      top: 1.9%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    @media (width<=900px) {
+      display: none;
+    }
+  }
+}

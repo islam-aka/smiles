@@ -1,0 +1,155 @@
+@import '@/styles/variables';
+
+.buttonContainer {
+  width: 138px;
+  height: 53px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 9px auto 0;
+  @media all and (max-width: 410px) {
+    margin: 0;
+  }
+  &--gap {
+    margin-top: 35px;
+  }
+  .buttonElem {
+    position: relative;
+    background-color: rgba(0, 0, 0, 0);
+    width: 138px;
+    height: 53px;
+    padding-bottom: 2px;
+    background-image: url('/src/assets/icons/button-white.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    appearance: none;
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    user-select: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    @media all and (max-width: 400px) {
+      height: 48px;
+    }
+    &active {
+      background-image: url('@/assets/icons/button-yellow.svg');
+    }
+    span {
+      position: relative;
+      color: $grey;
+      @media all and (max-width: 850px) {
+        color: $light-black;
+      }
+    }
+    //ru btn
+    .btnRuSpan1 {
+      top: -1px;
+      transform: rotate(8.48deg);
+    }
+    .btnRuSpan2 {
+      top: 1px;
+      transform: rotate(5.06deg);
+    }
+    .btnRuSpan3 {
+      top: 2px;
+      transform: rotate(1.64deg);
+    }
+    .btnRuSpan4 {
+      top: 2.5px;
+      transform: rotate(-1.44deg);
+    }
+    .btnRuSpan5 {
+      top: 2px;
+      transform: rotate(-4.53deg);
+    }
+    .btnRuSpan6 {
+      top: 1px;
+      transform: rotate(-7.5deg);
+    }
+    .btnRuSpan7 {
+      top: -1px;
+      transform: rotate(-10.48deg);
+    }
+    //kz btn
+    .btnKzSpan1 {
+      top: 0.5px;
+      transform: rotate(8.48deg);
+    }
+    .btnKzSpan2 {
+      top: 2px;
+      transform: rotate(5.06deg);
+    }
+    .btnKzSpan3 {
+      top: 2.5px;
+      transform: rotate(1.64deg);
+    }
+    .btnKzSpan4 {
+      top: 2.5px;
+      transform: rotate(-1.44deg);
+    }
+    .btnKzSpan5 {
+      top: 2px;
+      transform: rotate(-4.53deg);
+    }
+    .btnKzSpan6 {
+      top: 0.5px;
+      transform: rotate(-7.5deg);
+    }
+    &:hover {
+      background-image: url('@/assets/icons/button-yellow.svg');
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      span {
+        color: $light-black;
+      }
+    }
+    @media all and (max-width: 850px) {
+      background-image: url('@/assets/icons/button-yellow.svg');
+    }
+    .buttonContent {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      .orderCount {
+        color: $light-black;
+        padding-top: 4px;
+        font-size: 18px;
+      }
+      button {
+        border-radius: 80%;
+        width: 80%;
+        height: 100%;
+        height: 100%;
+        width: 100%;
+        margin: 0px;
+        padding: 0px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        outline: none;
+        background-color: rgba(0, 0, 0, 0);
+        cursor: pointer;
+        img {
+          margin: 0px;
+          width: 14px;
+          height: 20px;
+        }
+      }
+    }
+  }
+}

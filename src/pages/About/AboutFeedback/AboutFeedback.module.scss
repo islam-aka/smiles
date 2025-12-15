@@ -1,0 +1,156 @@
+@import '@/styles/variables';
+
+.feedback {
+  width: calc(100% - 48px);
+  margin: 0 auto;
+  position: relative;
+  min-height: 710px;
+  box-shadow: 0px 4px 20px rgba(91, 91, 91, 0.14);
+  background-color: rgba(255, 255, 255, 1);
+  padding: 40px;
+  background-color: white;
+
+  &__bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 0;
+    border-top-right-radius: 60px;
+
+    @media all and (max-width: 768px) {
+      display: none;
+    }
+  }
+
+  button:disabled {
+    cursor: default;
+    background: #efeeeb;
+    color: #9e9e9e;
+  }
+
+  &__title {
+    color: $main-green;
+    font-size: 30px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin: 0;
+    position: a;
+    z-index: 1;
+  }
+
+  &__subtitle {
+    font-size: 50px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin: 0;
+    color: rgba(87, 87, 87, 1);
+    position: relative;
+    z-index: 1;
+  }
+
+  &__text {
+    color: rgba(87, 87, 87, 1);
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0;
+    width: 55%;
+  }
+
+  &__form {
+    label {
+      height: 91px;
+      div {
+        margin-top: 24px;
+        width: 100%;
+        border: 1px solid rgba(221, 220, 218, 1);
+        border-radius: 20px;
+        padding: 20px 5px 15px 18px;
+        @media all and (max-width: 768px) {
+          margin-top: 10px;
+          padding: 5px 5px 7px 10px;
+        }
+
+        p {
+          margin: 0;
+          font-size: 16px;
+          font-weight: 700;
+          color: rgba(87, 87, 87, 1);
+          text-transform: uppercase;
+        }
+        input,
+        textarea {
+          all: unset;
+          font-size: 20px;
+          font-weight: 400;
+          margin-top: 8px;
+          width: 100%;
+          overflow-x: auto;
+          @media all and (max-width: 768px) {
+            margin-top: 4px;
+          }
+        }
+      }
+    }
+    button {
+      cursor: pointer;
+      width: 275px;
+      height: 68px;
+      background-color: $main-yellow;
+      border-radius: 52px;
+      margin-top: 40px;
+      border-style: none;
+      font-size: 18px;
+      font-weight: 700;
+      color: rgba(87, 87, 87, 1);
+      text-transform: uppercase;
+    }
+  }
+}
+
+//adaptive
+
+@media all and (max-width: 800px) {
+  .feedback {
+    &__form {
+      input {
+        white-space: normal;
+      }
+    }
+    &__text {
+      width: 75%;
+    }
+  }
+}
+
+@media all and (max-width: 768px) {
+  .feedback {
+    border-radius: 32px;
+    background-size: 185px;
+    padding: 24px 18px;
+    min-height: 545px;
+    border-radius: 30px;
+    &__title {
+      font-size: 18px;
+    }
+    &__subtitle {
+      font-size: 28px;
+    }
+    &__text {
+      font-size: 16px;
+    }
+    &__form {
+      label {
+        div {
+          p {
+            font-size: 13px;
+          }
+          input,
+          textarea {
+            font-size: 18px;
+            overflow-x: auto;
+          }
+        }
+      }
+    }
+  }
+}

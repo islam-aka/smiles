@@ -1,0 +1,31 @@
+@import '@/styles/variables';
+
+.title,
+.close {
+  background-color: $main-yellow;
+  width: 100%;
+  p {
+    text-transform: uppercase;
+    margin: 0;
+    font-family: 'Exo 2';
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 19.8px;
+    text-align: center;
+    @media all and (max-width: 425px) {
+      font-size: 14px;
+    }
+  }
+}
+.title {
+  padding: 10.5px;
+}
+
+.close {
+  position: fixed;
+  z-index: 6;
+  top: 72px;
+  @media (max-width: 450px) {
+    top: 50px;
+  }
+}

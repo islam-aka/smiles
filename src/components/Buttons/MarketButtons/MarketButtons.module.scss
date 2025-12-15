@@ -1,0 +1,49 @@
+@import '@/styles/variables';
+
+.market-banner {
+  position: relative;
+  color: #fff;
+  margin-top: 148px;
+  margin-bottom: 64px;
+  &__links {
+    display: flex;
+    gap: 18px;
+  }
+  &__link {
+    border-radius: 6px;
+    width: 100%;
+    background: $main-green;
+    img {
+      object-fit: cover;
+    }
+  }
+}
+
+@media screen and (max-width: 1045px) {
+  .market-banner {
+    &:after {
+      right: 10px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .market-banner {
+    overflow: hidden;
+    &__links {
+      display: flex;
+      justify-content: space-between;
+    }
+    &.footer-banner__custom-style {
+      border-radius: 6px;
+    }
+    &__link {
+      border-radius: 11px;
+      box-shadow: 0px 4px 20px 0px rgba(91, 91, 91, 0.445);
+      display: flex;
+      justify-content: center;
+      overflow: hidden;
+      background: $main-green;
+    }
+  }
+}

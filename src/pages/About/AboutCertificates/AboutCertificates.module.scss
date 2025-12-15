@@ -1,0 +1,62 @@
+@import '@/styles/variables';
+
+.certificates {
+  &-title {
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 56px;
+    margin-top: 80px;
+    margin-bottom: 46px;
+    color: rgba(87, 87, 87, 1);
+  }
+  &-portfolio {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    &-wrapper {
+      width: 49%;
+      border-radius: 32px;
+      border: 7px solid $light-grey;
+      img {
+        width: 100%;
+        border-radius: 32px;
+      }
+    }
+  }
+}
+
+//adaptive
+
+@media all and (max-width: 1120px) {
+  .certificates {
+    &-portfolio {
+      overflow-x: auto;
+      width: 100%;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+      column-gap: 10px;
+      &-wrapper {
+        width: 304px;
+        height: 210px;
+        img {
+          width: 294px;
+          height: 200px;
+        }
+      }
+    }
+    .certificates-portfolio::-webkit-scrollbar {
+      display: none;
+      width: 0;
+    }
+  }
+}
+
+@media all and (max-width: 768px) {
+  .certificates {
+    margin-bottom: 26px;
+    &-title {
+      font-size: 28px;
+    }
+  }
+}

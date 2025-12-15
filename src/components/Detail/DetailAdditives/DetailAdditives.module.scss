@@ -1,0 +1,55 @@
+@import '@/styles/variables';
+.additives {
+  margin-top: 24px;
+  &__title {
+    color: $main-grey;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: setLH(24, 28.8);
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 14px;
+  }
+  &__list {
+    @extend %list;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  &__item-content {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0px 4px 17px rgba(185, 185, 185, 0.15);
+    max-width: 132px;
+    text-align: center;
+    padding: 0 0 25px;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    &:hover {
+      cursor: pointer;
+      border-color: $main-green;
+    }
+  }
+  &__item-check {
+    display: none;
+    &:checked + .additives__item-content {
+      border-color: $main-green;
+    }
+  }
+
+  &__item-weight {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: setLH(18, 21.6);
+    color: $main-green;
+    text-transform: uppercase;
+  }
+  &__item-title {
+    color: #8e8e8e;
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: setLH(14, 12.6);
+  }
+}

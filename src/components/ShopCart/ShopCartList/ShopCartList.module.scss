@@ -1,0 +1,15 @@
+.shopcart-list {
+  padding: 12px 0 32px 0;
+  margin: 0;
+  list-style: none;
+  height: auto;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.shopcart-list::-webkit-scrollbar {
+  width: 0;
+  background-color: transparent;
+}

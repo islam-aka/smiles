@@ -1,0 +1,17 @@
+@import '@/styles/_variables';
+
+.bonus {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 110%;
+  margin: 0 29px 0 0;
+  padding: 3px 6px;
+  display: flex;
+  align-items: center;
+  border-radius: 18px;
+  background-color: $main-yellow;
+  img {
+    margin-left: 4px;
+    width: 18px;
+  }
+}

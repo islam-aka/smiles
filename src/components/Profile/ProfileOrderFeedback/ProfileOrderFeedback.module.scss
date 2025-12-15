@@ -1,0 +1,213 @@
+@import '@/styles/variables';
+
+.feedbackModal {
+  padding: 32px 20px 20px;
+  color: $main-grey;
+  text-align: center;
+  max-width: 620px;
+  width: 100%;
+  background-color: white;
+  border-radius: 20px;
+  width: calc(100% - 20px);
+  margin: 0 auto;
+
+  @media all and (max-width: 768px) {
+    padding: 25px 20px 20px 20px;
+  }
+
+  @media all and (max-width: 500px) {
+    width: 350px;
+  }
+
+  h2 {
+    margin: 0 0 24px 0;
+    font-size: 30px;
+    font-weight: 800;
+
+    @media all and (max-width: 768px) {
+      margin: 0 0 16px 0;
+    }
+  }
+
+  &__rating {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    svg {
+      cursor: pointer;
+      @media all and (max-width: 500px) {
+        width: 50px;
+      }
+    }
+    &__item {
+      &--good {
+        path {
+          fill: #f9eb1d;
+        }
+      }
+    }
+  }
+
+  h3 {
+    font-size: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+
+    @media all and (max-width: 768px) {
+      margin: 24px 0 16px 0;
+    }
+  }
+
+  &__additionally {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 25px;
+    @media all and (max-width: 768px) {
+      margin-bottom: 20px;
+    }
+    @media all and (max-width: 540px) {
+      overflow-y: scroll;
+      gap: 15px;
+      width: 400px;
+      height: 120px;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+    @media all and (max-width: 540px) {
+      width: auto;
+    }
+    &__item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      cursor: pointer;
+      padding: 1px 0;
+      &--good {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+      }
+    }
+
+    img {
+      width: 85px;
+      @media all and (max-width: 560px) {
+        width: 72px;
+      }
+    }
+
+    p {
+      font-family: 'Exo 2';
+      margin: 0;
+      text-align: center;
+      line-height: 110%;
+      font-size: 16px;
+      font-weight: 600;
+
+      @media all and (max-width: 768px) {
+        font-size: 14px;
+      }
+    }
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 112px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 110%;
+    padding: 20px;
+    border: 2px solid #dddcda;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    appearance: textfield;
+    outline: none;
+    resize: none;
+    -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    &::-webkit-scrollbar {
+      width: 0px;
+    }
+  }
+  .btn {
+    button {
+      cursor: pointer;
+      color: #fff;
+      border-radius: 30px;
+      padding: 18px 0;
+      width: 100%;
+      background-color: $main-green;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 110%;
+      text-transform: uppercase;
+      &:hover {
+        border-color: $hover-light-green !important;
+        background-color: $hover-light-green;
+      }
+
+      &:disabled {
+        color: $grey;
+        background-color: $light-grey;
+        border-color: $light-grey !important;
+      }
+    }
+  }
+}
+
+
+.link {
+  width: 100%;
+}
+
+.feedbackSubtitle {
+  color: $main-grey;
+}
+
+.btn__link {
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  color: #fff;
+  border-radius: 30px;
+  padding: 18px 0;
+  width: 100%;
+  background-color: $main-green;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 110%;
+  text-transform: uppercase;
+  transition: 0.1s;
+
+  &:hover {
+    background-color: #43c23c;
+  }
+}
+
+.done {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px;
+  svg {
+    width: 206px;
+  }
+
+  h3 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 110%;
+    text-transform: uppercase;
+  }
+}

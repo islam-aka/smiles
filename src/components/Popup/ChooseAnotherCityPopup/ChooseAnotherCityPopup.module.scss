@@ -1,0 +1,34 @@
+@import '@/styles/variables';
+
+.address__form {
+  &-label {
+    width: 400px;
+    height: 76px;
+
+    div {
+      border: 1px solid rgba(221, 220, 218, 1);
+      border-radius: 14px;
+      padding: 16px 16px 16px 18px;
+      margin-bottom: 32px;
+      p {
+        margin: 0;
+        font-size: 14px;
+        color: #8e8e8e;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+      input {
+        padding: 0;
+        margin-top: 10px;
+        color: $main-grey;
+        text-transform: uppercase;
+        font-weight: 600;
+        width: 100%;
+        border: none;
+        &:focus {
+          outline: none;
+        }
+      }
+    }
+  }
+}
